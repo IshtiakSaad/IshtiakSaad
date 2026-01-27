@@ -7,12 +7,24 @@
 ## 🏷️ About Me  
 I work at the intersection of systems engineering and applied artificial intelligence, designing architectures that prioritize scalability, reproducibility, and observability.
 
+I build backends that don’t die when users show up.
 My current focus is on building modular, cloud-native platforms and exploring how AI-driven inference and automation can enhance both system resilience and developer productivity.
 
-I approach engineering as both a craft and a discipline. Combining software craftsmanship with research-grade precision to design solutions that are experimentally sound and production-ready.
+Not demos. Not hackathon glue. Systems that stay upright when traffic spikes, data gets messy, and assumptions turn out to be wrong. I work primarily in TypeScript and Node, with both SQL and NoSQL databases, because real systems don’t get to pretend one model fits everything. Authentication that actually holds. Authorization that doesn’t quietly rot. Schemas that don’t need to be rewritten every sprint because someone forgot about versioning or relationships.
 
-My experience spans from front-end interfaces to backend APIs, unified by a consistent focus on clean design, performance optimization, and developer experience.
-Lately, I’ve been particularly interested in how AI and modern web technologies converge to solve complex, real-world problems.
+I design APIs assuming they’ll be abused—by clients, by edge cases, by future developers who didn’t read the docs. I design systems assuming they’ll fail—because they will. And I design deployments assuming someone will screw up—because eventually, someone always does. The goal isn’t elegance in isolation. It’s survivability under pressure.
+
+I’m comfortable owning systems end to end. That means data modeling before endpoints, failure modes before happy paths, and migrations before features. It means understanding how a change propagates through the stack, not just whether the build passes. I care about transactional integrity, idempotency, and consistency because once users trust a system with their data, you don’t get to hand-wave mistakes away.
+
+I’ve built and operated production applications where scale wasn’t theoretical. Systems where background jobs mattered, where caching wasn’t optional, where observability stopped being a “later” problem. I’ve dealt with the consequences of design decisions long after the excitement of shipping wore off. That tends to change how you write code.
+
+On the frontend, I use modern React and Next.js, but only insofar as it serves the system. State is a liability. Complexity compounds. If something can be simpler, it should be. I’m not interested in clever abstractions that impress other developers but confuse the next person who has to debug them at 2 a.m.
+
+Right now, I’m deepening my DevOps and distributed systems work. Not to chase buzzwords, but to close the gap between building software and keeping it alive. Containers, CI/CD, infrastructure decisions, scaling strategies—these aren’t separate concerns. They’re part of the same system, and pretending otherwise is how teams accumulate technical debt with users attached to it.
+
+I’m interested in environments where engineering decisions matter, where systems are expected to grow, and where stability is valued as much as speed. I don’t optimize for fast demos. I optimize for boring operations, predictable behavior, and systems that don’t require apologies when they succeed.
+
+In short: I build software for the part after launch.
 
 ## 🔥 Current Activities  
 - **Developing Indie Circuit & iSaved:** Architecting a vertically scalable, containerized system with a service-oriented design, focusing on clean data boundaries, distributed authentication, and role-based permissions.  
