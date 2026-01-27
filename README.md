@@ -12,7 +12,7 @@ My current focus is on building modular, cloud-native platforms and exploring ho
 
 Not demos. Not hackathon glue. Systems that stay upright when traffic spikes, data gets messy, and assumptions turn out to be wrong. I work primarily in TypeScript and Node, with both SQL and NoSQL databases, because real systems don’t get to pretend one model fits everything. Authentication that actually holds. Authorization that doesn’t quietly rot. Schemas that don’t need to be rewritten every sprint because someone forgot about versioning or relationships.
 
-I design APIs assuming they’ll be abused—by clients, by edge cases, by future developers who didn’t read the docs. I design systems assuming they’ll fail—because they will. And I design deployments assuming someone will screw up—because eventually, someone always does. The goal isn’t elegance in isolation. It’s survivability under pressure.
+I design APIs assuming they’ll be abused, by clients, by edge cases, by future developers who didn’t read the docs. I design systems assuming they’ll fail, because they will. And I design deployments assuming someone will screw up because eventually, someone always does. The goal isn’t elegance in isolation. It’s survivability under pressure.
 
 I’m comfortable owning systems end to end. That means data modeling before endpoints, failure modes before happy paths, and migrations before features. It means understanding how a change propagates through the stack, not just whether the build passes. I care about transactional integrity, idempotency, and consistency because once users trust a system with their data, you don’t get to hand-wave mistakes away.
 
