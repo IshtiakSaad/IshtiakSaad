@@ -14,7 +14,7 @@
 
 ## About
 
-I'm a research engineer: I do AI research, and I build the systems it runs on. I'm a Research Assistant at ELITE Research Lab under [Kishor Morol](https://github.com/kishormorol), a Research Intern at the Computational Intelligence and Operations Laboratory (CIOL) under [Azmine Toushik Wasi](https://scholar.google.com/citations?user=X3gRvogAAAAJ&hl=en), and co-founder and research lead of AIR Lab with [Mominul Islam](https://scholar.google.com/citations?hl=en&user=KNNbmSoAAAAJ). Across ELITE and AIR, I mentor eight students. I start an M.S. in Computer Science at BRAC University in January 2027. I work on AI systems you can trust, and on finding out when you can't:
+I'm a research engineer: I do AI research, and I build the systems it runs on. I'm a Research Assistant at ELITE Research Lab under [Kishor Morol](https://github.com/kishormorol), a Research Assistant at the Computational Intelligence and Operations Laboratory (CIOL) under [Azmine Toushik Wasi](https://scholar.google.com/citations?user=X3gRvogAAAAJ&hl=en), and co-founder and research lead of AIR Lab with [Mominul Islam](https://scholar.google.com/citations?hl=en&user=KNNbmSoAAAAJ). Across ELITE and AIR, I mentor eight students. I work on AI systems you can trust, and on finding out when you can't:
 
 * **Agent systems:** uncertainty and failure in LLM multi-agent systems, whether failure attributions survive a real intervention, and how agents get steered without being told to.
 * **LLMs, VLMs & evaluation:** efficient long-video understanding, retrieval without an LLM in the loop, and benchmarks whose rankings hinge on a variable nobody reported.
@@ -36,7 +36,7 @@ Before research took over, I was a Software Engineer II at Inovetix, shipping ba
 
 - **ELITE Research Lab** — Research Assistant (2026–Present)
 - **AIR Lab** — Co-founder & Research Lead (2026–Present)
-- **Computational Intelligence and Operations Laboratory (CIOL)** — Research Intern (2026–Present)
+- **Computational Intelligence and Operations Laboratory (CIOL)** — Research Assistant (2026–Present)
 - **Bangladesh Computational Social Science Lab (2023–Present)** — Research Collaborator with Dr. Nur Ahmed (2024–2026)
 
 ## SWE Experience
