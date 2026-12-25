@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://scholar.google.com/citations?user=zwC4aawAAAAJ&hl=en"><img alt="Google Scholar" src="https://img.shields.io/badge/Google_Scholar-4285F4?style=flat-square&logo=googlescholar&logoColor=white" /></a>
-  <a href="https://www.imsaad.xyz"><img alt="Website" src="https://img.shields.io/badge/Website-1e3a5f?style=flat-square&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://ishtiaksaad.github.io"><img alt="Website" src="https://img.shields.io/badge/Website-1e3a5f?style=flat-square&logo=googlechrome&logoColor=white" /></a>
   <a href="https://linkedin.com/in/ishtiaksaad"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:ishtiak.m.saad@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" /></a>
 </p>
